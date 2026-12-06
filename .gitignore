@@ -1,0 +1,38 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+
+.idea/*
+!.idea/codeStyles/
+!.idea/codeStyles/*
+!.idea/codeStyles/Project.xml
+!.idea/codeStyles/codeStyleConfig.xml
+
+# gradle
+build
+.gradle
+logs
+.vscode
+
+# other
+eclipse
+run
+runs
+run-gametest
+.architectury-transformer/
+**/extra-mods-*
+.DS_Store
+
+# 开发过程迁移文档不纳入版本控制
+docs/migration-*.md
+*迁移文档*.md
